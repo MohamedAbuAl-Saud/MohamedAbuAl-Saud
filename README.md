@@ -1,0 +1,50 @@
+# Mohamed Abu Al-Saud Izzat
+
+Cybersecurity student in Egypt, learning offensive security and building the tools I want to use.
+
+I run the Arabic cybersecurity channel [@cybersecurityTemSM](https://t.me/cybersecurityTemSM), where I publish vulnerability alerts and explainers, and I am writing the SM series, an Arabic book series that takes a complete beginner from what a computer is to running their first lab.
+
+## What I am working on
+
+- **Security tooling in Python**: a recon toolkit, a phishing analyzer, a Linux hardening auditor, a web vulnerability scanner, and a detection lab that turns captured events into MITRE mapped alerts.
+- **Learning offensive security**: hands-on labs, deliberately vulnerable targets I build myself, and write-ups of what each finding means and how to fix it.
+- **The SM series**: Arabic cybersecurity books for beginners, with the first two volumes free.
+
+## Projects
+
+| Repository | What it is |
+| --- | --- |
+| [recon-toolkit](https://github.com/MohamedAbuAl-Saud/recon-toolkit) | TCP port scanner, subdomain enumeration and HTTP security header audit, with JSON and Markdown reports. |
+| [phishing-analyzer](https://github.com/MohamedAbuAl-Saud/phishing-analyzer) | Email header and authentication analyzer: SPF, DKIM, DMARC, IOC extraction and a weighted risk score. |
+| [web-vuln-scanner](https://github.com/MohamedAbuAl-Saud/web-vuln-scanner) | Web vulnerability scanner covering ten classes, from SQL injection to XXE, with a dashboard and a standalone report. |
+| [linux-hardening-auditor](https://github.com/MohamedAbuAl-Saud/linux-hardening-auditor) | CIS Benchmark style audit for Linux hosts: SSH, users, permissions, services and kernel settings. |
+| [soc-lab](https://github.com/MohamedAbuAl-Saud/soc-lab) | Detection engineering lab: a vulnerable target, five attack scenarios, real event capture, Wazuh rules and a MITRE mapped detector. |
+| [vuln-flask-lab](https://github.com/MohamedAbuAl-Saud/vuln-flask-lab) | Intentionally vulnerable Flask app with eight hands-on labs, CVSS reports, exploits and fixes. |
+| [password-lab](https://github.com/MohamedAbuAl-Saud/password-lab) | Password cracking and storage lab with measured benchmarks and real crack times. |
+| [IP-TOR-Variable](https://github.com/MohamedAbuAl-Saud/IP-TOR-Variable) | Tor exit IP rotation with connection verification, leak detection and exit node lookup. |
+| [SM-Encryption-Tool](https://github.com/MohamedAbuAl-Saud/SM-Encryption-Tool) | Encryption and decryption tool: AES, ChaCha20, RSA, password hashing, classical ciphers and encodings in one page. |
+| [ai-telegram-agent](https://github.com/MohamedAbuAl-Saud/ai-telegram-agent) | Telegram AI assistant with a real tool loop, per-user memory and usage limits. |
+
+## Certificates
+
+- Cisco Ethical Hacker
+- Fortinet Certified Fundamentals in Cybersecurity
+- TryHackMe Pre Security
+- IBM SkillsBuild Cybersecurity Fundamentals
+- CS50 Cybersecurity (HarvardX)
+- Mahara-Tech Web Penetration Testing
+- Simplilearn Introduction to Cyber Security
+- Python Essentials 1 (Cisco Networking Academy)
+- HP LIFE
+
+I am also working through the Cisco Networking Academy cybersecurity tracks.
+
+## Contact
+
+- Telegram: [@A_Y_TR](https://t.me/A_Y_TR)
+- Channel: [@cybersecurityTemSM](https://t.me/cybersecurityTemSM)
+- Website: [mohamed-abualsaud.vercel.app](https://mohamed-abualsaud.vercel.app)
+
+---
+
+&copy; 2026 Mohamed Abu Al-Saud Izzat. All rights reserved.
