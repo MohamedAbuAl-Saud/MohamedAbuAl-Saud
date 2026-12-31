@@ -27,6 +27,12 @@ I run the Arabic cybersecurity channel [@cybersecurityTemSM](https://t.me/cybers
 
 ## Certificates
 
+- Cisco Certified Support Technician Cybersecurity, CCST (Cisco, December 2026)
+- Network Defense (Cisco Networking Academy, December 2026)
+- Network Addressing and Basic Troubleshooting (Cisco Networking Academy, December 2026)
+- Networking Devices and Initial Configuration (Cisco Networking Academy, December 2026)
+- Network Security, 25 hours (OpenLearn, The Open University, November 2026)
+- Networking Fundamentals & Network Access (Packt, through Coursera, August 2026)
 - Cisco Ethical Hacker
 - Fortinet Certified Fundamentals in Cybersecurity
 - TryHackMe Pre Security
@@ -37,7 +43,7 @@ I run the Arabic cybersecurity channel [@cybersecurityTemSM](https://t.me/cybers
 - Python Essentials 1 (Cisco Networking Academy)
 - HP LIFE
 
-I am also working through the Cisco Networking Academy cybersecurity tracks.
+Alongside these I am working through further Cisco Networking Academy cybersecurity tracks.
 
 ## Contact
 
