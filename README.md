@@ -28,22 +28,31 @@ I run the Arabic cybersecurity channel [@cybersecurityTemSM](https://t.me/cybers
 ## Certificates
 
 - Cisco Certified Support Technician Cybersecurity, CCST (Cisco, December 2026)
-- Network Defense (Cisco Networking Academy, December 2026)
 - Network Addressing and Basic Troubleshooting (Cisco Networking Academy, December 2026)
+- Getting Started with Cisco Packet Tracer (Cisco Networking Academy, December 2026)
+- Network Support and Security (Cisco Networking Academy, December 2026)
+- Network Defense (Cisco Networking Academy, December 2026)
+- Ethical Hacker (Cisco Networking Academy, December 2026)
 - Networking Devices and Initial Configuration (Cisco Networking Academy, December 2026)
+- Networking Basics (Cisco Networking Academy, December 2026)
+- English for IT 2 (Cisco Networking Academy, November 2026)
+- Endpoint Security (Cisco Networking Academy, November 2026)
+- Introduction to Cybersecurity (Cisco Networking Academy, November 2026)
+- Introduction to Modern AI (Cisco Networking Academy, November 2026)
+- Build your Resume with AI (Cisco Networking Academy, November 2026)
+- Prompt Like an Engineer (Cisco Networking Academy, November 2026)
+- Pre Security Learning path (TryHackMe, November 2026)
+- Python Essentials 1 (Cisco Networking Academy, November 2026)
 - Network Security, 25 hours (OpenLearn, The Open University, November 2026)
+- Introduction to Cybersecurity Awareness (HP LIFE, October 2026)
 - Networking Fundamentals & Network Access (Packt, through Coursera, August 2026)
-- Cisco Ethical Hacker
+- Cybersecurity Fundamentals (IBM SkillsBuild, March 2026)
+- Introduction to Cybersecurity (CS50, Harvard University, 2026)
 - Fortinet Certified Fundamentals in Cybersecurity
-- TryHackMe Pre Security
-- IBM SkillsBuild Cybersecurity Fundamentals
-- CS50 Cybersecurity (HarvardX)
-- Mahara-Tech Web Penetration Testing
-- Simplilearn Introduction to Cyber Security
-- Python Essentials 1 (Cisco Networking Academy)
-- HP LIFE
+- Web Penetration Testing (Mahara-Tech)
+- Introduction to Cyber Security (Simplilearn)
 
-Alongside these I am working through further Cisco Networking Academy cybersecurity tracks.
+Most of the Cisco Networking Academy courses were delivered through the Ministry of Education-Giza program.
 
 ## Contact
 
