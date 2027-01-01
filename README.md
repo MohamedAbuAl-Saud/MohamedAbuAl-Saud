@@ -4,26 +4,35 @@ Cybersecurity student in Egypt, learning offensive security and building the too
 
 I run the Arabic cybersecurity channel [@cybersecurityTemSM](https://t.me/cybersecurityTemSM), where I publish vulnerability alerts and explainers, and I am writing the SM series, an Arabic book series that takes a complete beginner from what a computer is to running their first lab.
 
-## What I am working on
-
-- **Security tooling in Python**: a recon toolkit, a phishing analyzer, a Linux hardening auditor, a web vulnerability scanner, and a detection lab that turns captured events into MITRE mapped alerts.
-- **Learning offensive security**: hands-on labs, deliberately vulnerable targets I build myself, and write-ups of what each finding means and how to fix it.
-- **The SM series**: Arabic cybersecurity books for beginners, with the first two volumes free.
-
 ## Projects
+
+Security tooling I built and documented, roughly from the biggest to the smallest. All of it is public, and each repo has its own README with screenshots and how to run it.
 
 | Repository | What it is |
 | --- | --- |
-| [recon-toolkit](https://github.com/MohamedAbuAl-Saud/recon-toolkit) | TCP port scanner, subdomain enumeration and HTTP security header audit, with JSON and Markdown reports. |
-| [phishing-analyzer](https://github.com/MohamedAbuAl-Saud/phishing-analyzer) | Email header and authentication analyzer: SPF, DKIM, DMARC, IOC extraction and a weighted risk score. |
-| [web-vuln-scanner](https://github.com/MohamedAbuAl-Saud/web-vuln-scanner) | Web vulnerability scanner covering ten classes, from SQL injection to XXE, with a dashboard and a standalone report. |
-| [linux-hardening-auditor](https://github.com/MohamedAbuAl-Saud/linux-hardening-auditor) | CIS Benchmark style audit for Linux hosts: SSH, users, permissions, services and kernel settings. |
-| [soc-lab](https://github.com/MohamedAbuAl-Saud/soc-lab) | Detection engineering lab: a vulnerable target, five attack scenarios, real event capture, Wazuh rules and a MITRE mapped detector. |
-| [vuln-flask-lab](https://github.com/MohamedAbuAl-Saud/vuln-flask-lab) | Intentionally vulnerable Flask app with eight hands-on labs, CVSS reports, exploits and fixes. |
-| [password-lab](https://github.com/MohamedAbuAl-Saud/password-lab) | Password cracking and storage lab with measured benchmarks and real crack times. |
+| [SMRecon](https://github.com/MohamedAbuAl-Saud/SMRecon) | Attack-surface recon in pure Python with no dependencies: IP-pinned DNS, subdomains from certificate transparency, port and service detection, TLS grading, web-surface checks and CPE-based CVE matching. Every finding carries a CVSS 3.1 vector, evidence and a fix, in JSON, HTML and PDF reports. |
+| [SOC-EMPLOYEE-SM](https://github.com/MohamedAbuAl-Saud/SOC-EMPLOYEE-SM) | A drop-in SOC analyst for one website: a reverse proxy that matches every request against readable detection rules, groups findings into incidents, explains them and alerts on Telegram, with a dashboard. Monitors by default, blocks only when asked. |
+| [web-vuln-scanner](https://github.com/MohamedAbuAl-Saud/web-vuln-scanner) | Flask web vulnerability scanner for SQL injection, XSS, CSRF and open redirects, confirming each finding with a second request instead of guessing. Severity, evidence and remediation in a dashboard and a standalone report. |
+| [ai-telegram-agent](https://github.com/MohamedAbuAl-Saud/ai-telegram-agent) | Telegram AI assistant built on a real tool loop: the model picks a tool, reads the result, then answers, with per-user memory, daily limits and a swappable model provider. |
+| [soc-lab](https://github.com/MohamedAbuAl-Saud/soc-lab) | Detection engineering lab: a vulnerable target, five attack scenarios that really execute, the captured events, and eight detection rules shipped as a Python engine and as native Wazuh rules mapped to MITRE ATT&CK. |
+| [vuln-flask-lab](https://github.com/MohamedAbuAl-Saud/vuln-flask-lab) | Intentionally vulnerable Flask app with eight hands-on labs, each with a CVSS-scored report, the exploit steps, the evidence and the fixing code. |
+| [SM-Encryption-Tool](https://github.com/MohamedAbuAl-Saud/SM-Encryption-Tool) | Self-hosted web tool for 35 encryption, hashing and encoding operations on one page: AES-GCM and CBC, ChaCha20-Poly1305, RSA, password hashing, classical ciphers and encodings. |
+| [phishing-analyzer](https://github.com/MohamedAbuAl-Saud/phishing-analyzer) | Email (.eml) header and authentication analyzer: SPF, DKIM and DMARC, IOC extraction, and a weighted risk score with JSON and Markdown reports. |
+| [linux-hardening-auditor](https://github.com/MohamedAbuAl-Saud/linux-hardening-auditor) | Read-only CIS Benchmark style audit for Linux hosts: SSH, users, permissions, services, kernel settings and firewall, with a score, a grade and the exact remediation command for every failure. |
+| [recon-toolkit](https://github.com/MohamedAbuAl-Saud/recon-toolkit) | TCP port scanner, subdomain enumeration and HTTP security header audit in one dependency-free CLI, with JSON and Markdown reports. |
+| [password-lab](https://github.com/MohamedAbuAl-Saud/password-lab) | Password cracking and storage lab: measured benchmarks for MD5, SHA, bcrypt and Argon2id, a real dictionary attack, and the difference reported as crack time. |
 | [IP-TOR-Variable](https://github.com/MohamedAbuAl-Saud/IP-TOR-Variable) | Tor exit IP rotation with connection verification, leak detection and exit node lookup. |
-| [SM-Encryption-Tool](https://github.com/MohamedAbuAl-Saud/SM-Encryption-Tool) | Encryption and decryption tool: AES, ChaCha20, RSA, password hashing, classical ciphers and encodings in one page. |
-| [ai-telegram-agent](https://github.com/MohamedAbuAl-Saud/ai-telegram-agent) | Telegram AI assistant with a real tool loop, per-user memory and usage limits. |
+| [best-check-sm](https://github.com/MohamedAbuAl-Saud/best-check-sm) | Not security: an Arabic friendship quiz app where someone writes 5 to 20 questions about themselves and friends answer them, with server-side scoring and a leaderboard. React, TypeScript, Express and SQLite. |
+
+## What I am working on
+
+- **Security tooling in Python**: recon, phishing analysis, Linux hardening, web scanning, and a detection lab that turns captured events into MITRE mapped alerts.
+- **Learning offensive security**: hands-on labs, deliberately vulnerable targets I build myself, and write-ups of what each finding means and how to fix it.
+- **The SM series**: Arabic cybersecurity books for beginners, with the first two volumes free.
+
+## Toolbox
+
+Python · TypeScript and React · Flask · SQLite · Linux · Docker · Wazuh · Git
 
 ## Certificates
 
@@ -62,4 +71,4 @@ Most of the Cisco Networking Academy courses were delivered through the Ministry
 
 ---
 
-&copy; 2026 Mohamed Abu Al-Saud Izzat. All rights reserved.
+© 2026 Mohamed Abu Al-Saud Izzat. All rights reserved.
